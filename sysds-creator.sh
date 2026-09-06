@@ -1,8 +1,6 @@
 #!/bin/bash
 
 # Description:   Interactive systemd service unit generator
-# Author:        k1llm3sixy (https://github.com/k1llm3sixy)
-# License:       MIT
 #
 # Usage:         sudo ./sysds-creator.sh
 

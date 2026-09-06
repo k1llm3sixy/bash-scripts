@@ -1,8 +1,6 @@
 #! /bin/bash
 
 # Description:   Quick screen area OCR utility for Wayland.
-# Author:        k1llm3sixy (https://github.com/k1llm3sixy)
-# License:       MIT
 #
 # Dependencies: grim, slurp, tesseract, wl-clipboard
 # Usage:         ./ocr-grab.sh [language] (e.g., ./ocr-grab.sh eng+rus)
@@ -20,7 +18,7 @@ check_dependencies() {
     local deps=(grim slurp tesseract wl-copy notify-send)
     local failed=0
     
-    for cmd in "${dependencies[@]}"; do
+    for cmd in "${deps[@]}"; do
         if ! command -v "$cmd" &> /dev/null; then
             echo -e "${RED}[!] '$cmd' is not installed"
             failed=1
